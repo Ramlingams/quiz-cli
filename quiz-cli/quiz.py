@@ -3,8 +3,7 @@ import random
 import time
 from utils import load_questions, clear_screen
 
-def ask_question(q):   //comment
-    print("\n" + q["question"])
+def ask_question(q):   //comments to update    print("\n" + q["question"])
     options = q["options"]
     random.shuffle(options)
     for i, opt in enumerate(options, 1):
